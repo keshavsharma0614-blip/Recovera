@@ -15,6 +15,19 @@ Recovera is an intelligent SRE (Site Reliability Engineering) platform designed 
 
 ---
 
+## 📚 Documentation
+
+Detailed documentation is available in the `docs/` folder.
+
+- [Installation Guide](docs/installation.md)
+- [Architecture](docs/architecture.md)
+- [Workflow](docs/workflow.md)
+- [Integrations](docs/integrations.md)
+- [Security](docs/security.md)
+- [Troubleshooting](docs/troubleshooting.md)
+
+---
+
 ## 🌟 Overview
 
 Modern engineering teams are overwhelmed by the volume of production signals. When an incident occurs, the path from **Detection** to **Resolution** is often manual, slow, and prone to fatigue. 
